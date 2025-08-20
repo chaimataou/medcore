@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestion Présence - Faculté de Médecine</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f9ff;
+      color: #333;
+    }
+    header {
+      background: #0d6efd;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header h1 {
+      font-size: 20px;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      color: #0d6efd;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card i {
+      font-size: 40px;
+      color: #0d6efd;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1><i class="fa-solid fa-user-doctor"></i> Présence Médecine</h1>
+    <nav>
+      <a href="#">Accueil</a>
+      <a href="#">À propos</a>
+      <a href="#">Contact</a>
+      <a href="Loginactivity.kt">Se connecter</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Gestion moderne des présences</h2>
+    <p>Scannez le QR code pour enregistrer votre présence en toute simplicité.</p>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <i class="fa-solid fa-qrcode"></i>
+      <h3>QR Code</h3>
+      <p>Chaque séance génère un code unique pour les étudiants.</p>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-pills"></i>
+      <h3>Faculté de Médecine</h3>
+      <p>Adapté spécialement pour les cours de médecine.</p>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-stethoscope"></i>
+      <h3>Fiabilité</h3>
+      <p>Suivi des présences sans erreurs ni fraudes.</p>
+    </div>
+  </section>
+
+</body>
+</html>
